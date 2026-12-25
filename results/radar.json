@@ -1,0 +1,70 @@
+{
+  "W_Complete application (share 0.5)": {
+    "ungated": {
+      "cost_efficiency": 0.17738070502167747,
+      "hours_freed": 0.3006188929980426,
+      "false_accept_rate": 0.16782678195418105,
+      "governance_headroom": 1.0,
+      "robustness": 0.6733333333333333,
+      "error_safety": 0.0
+    },
+    "fixed": {
+      "cost_efficiency": 0.08032642022123938,
+      "hours_freed": 0.19184522395673612,
+      "false_accept_rate": 0.016264391284729594,
+      "governance_headroom": 0.9615204668496369,
+      "robustness": 0.7633333333333333,
+      "error_safety": 0.9030882252799795
+    },
+    "optimal": {
+      "cost_efficiency": 0.2941058983965431,
+      "hours_freed": 0.4268930580871183,
+      "false_accept_rate": 0.05699780449005866,
+      "governance_headroom": 1.0,
+      "robustness": 0.92,
+      "error_safety": 0.6603771827930311
+    },
+    "prepare": {
+      "cost_efficiency": 0.13516567621991915,
+      "hours_freed": 0.25,
+      "false_accept_rate": 0.0,
+      "governance_headroom": 1.0,
+      "robustness": 1.0,
+      "error_safety": 1.0
+    }
+  },
+  "W_Validate application (credit decision)": {
+    "ungated": {
+      "cost_efficiency": 0.0,
+      "hours_freed": 0.7862003103979275,
+      "false_accept_rate": 0.13457641047369262,
+      "governance_headroom": 0.0,
+      "robustness": 0.0,
+      "error_safety": 0.0
+    },
+    "fixed": {
+      "cost_efficiency": 0.0,
+      "hours_freed": 0.2851142480625287,
+      "false_accept_rate": 0.013906774977793886,
+      "governance_headroom": 0.0,
+      "robustness": 0.016666666666666666,
+      "error_safety": 0.8966626102684436
+    },
+    "optimal": {
+      "cost_efficiency": 0.0,
+      "hours_freed": 0.0,
+      "false_accept_rate": 0.0,
+      "governance_headroom": 0.5990291985867957,
+      "robustness": 0.06,
+      "error_safety": 1.0
+    },
+    "prepare": {
+      "cost_efficiency": 0.029638237115178215,
+      "hours_freed": 0.25,
+      "false_accept_rate": 0.0,
+      "governance_headroom": 0.6752239643482175,
+      "robustness": 0.5933333333333334,
+      "error_safety": 1.0
+    }
+  }
+}

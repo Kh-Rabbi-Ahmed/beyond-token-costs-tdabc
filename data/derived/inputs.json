@@ -1,0 +1,20 @@
+{
+  "months": 13.042049934296976,
+  "credit": {
+    "tasks": 1676.8836272040305,
+    "minutes": 16.677,
+    "decisions": 1.7838134430727024
+  },
+  "complete": {
+    "tasks": 2415.954559193955,
+    "minutes": 6.4836,
+    "decisions": 1.0
+  },
+  "denied_share": 0.17216856470135986,
+  "mean_amount": 16359.95609821729,
+  "allocated_monthly_cost": {
+    "process": 69124.60345894206,
+    "credit": 23304.42399248363,
+    "complete": 13053.34346652897
+  }
+}

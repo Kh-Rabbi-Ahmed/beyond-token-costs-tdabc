@@ -1,0 +1,27 @@
+concept:name,ate_abort,complete,resume,schedule,start,suspend,withdraw
+A_Accepted,0,31509,0,0,0,0,0
+A_Cancelled,0,10431,0,0,0,0,0
+A_Complete,0,31362,0,0,0,0,0
+A_Concept,0,31509,0,0,0,0,0
+A_Create Application,0,31509,0,0,0,0,0
+A_Denied,0,3753,0,0,0,0,0
+A_Incomplete,0,23055,0,0,0,0,0
+A_Pending,0,17228,0,0,0,0,0
+A_Submitted,0,20423,0,0,0,0,0
+A_Validating,0,38816,0,0,0,0,0
+O_Accepted,0,17228,0,0,0,0,0
+O_Cancelled,0,20898,0,0,0,0,0
+O_Create Offer,0,42995,0,0,0,0,0
+O_Created,0,42995,0,0,0,0,0
+O_Refused,0,4695,0,0,0,0,0
+O_Returned,0,23305,0,0,0,0,0
+O_Sent (mail and online),0,39707,0,0,0,0,0
+O_Sent (online only),0,2026,0,0,0,0,0
+W_Assess potential fraud,42,282,996,327,355,1277,3
+W_Call after offers,31085,342,29130,34656,31485,61218,3176
+W_Call incomplete files,20220,2793,39201,23055,23218,60042,0
+W_Complete application,10565,19104,22652,31532,29918,33266,1863
+W_Handle leads,151,3493,1247,20446,3727,1398,16802
+W_Personal Loan collection,0,0,7,2,4,9,0
+W_Shortened completion ,0,0,7,74,76,81,0
+W_Validate application,23161,15848,33920,39012,39444,58111,0

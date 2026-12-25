@@ -1,0 +1,62 @@
+{
+  "draws": 1500,
+  "symmetric_accuracy_median": 0.9665663334712915,
+  "symmetric_accuracy_p5": 0.8401281471906156,
+  "symmetric_accuracy_p95": 0.9890663792605672,
+  "share_without_feasible_catch_rate": 0.6446666666666667,
+  "always_approve_agreement": 0.8278314352986401,
+  "optimistic": {
+    "p_pos": 0.5035,
+    "saving_med": 0.20235525602244825,
+    "saving_p5": 0.0,
+    "saving_p95": 33.49810292701162,
+    "hours_med": 110.47389268086337,
+    "hours_p5": 0.0,
+    "hours_p95": 321.4836151838155,
+    "cash0_med": -3859.165816269754,
+    "cash05_med": 0.0,
+    "cash05_p5": -5015.509234428696,
+    "cash05_p95": 824.0731420374899,
+    "cash1_med": 47.15786082728596,
+    "gate_med": 0.705,
+    "esc_med": 0.262666193786813,
+    "assumed_cost_med": 856.7288538680554,
+    "be_cost_med": 845.610529526652,
+    "be_cost_p5": 221.6073838531711,
+    "be_cost_p95": 9532.888496724236,
+    "be_gov_med": 2.7724351858602896
+  },
+  "share_paying_at_zero_governance": 0.3325,
+  "share_paying_at_zero_governance_optimistic": 0.83625,
+  "share_paying_at_equal_rates": {
+    "0.95": 0.364,
+    "0.96": 0.4646666666666667,
+    "0.97": 0.604,
+    "0.98": 0.7833333333333333,
+    "0.99": 0.9713333333333334
+  },
+  "share_below_always_approve": 0.29,
+  "loss_charged_per_decision": {
+    "share_paying": 0.05225,
+    "breakeven_median": 83.28748595638899,
+    "breakeven_p5": 22.749824614359106,
+    "breakeven_p95": 918.3058779058856,
+    "optimistic_share_paying": 0.311
+  },
+  "single_accuracy": {
+    "application": {
+      "share_paying": 0.0695,
+      "breakeven_median": 139.93718090476824,
+      "breakeven_p5": 35.382223202000056,
+      "breakeven_p95": 1369.9712831537624
+    },
+    "decision": {
+      "share_paying": 0.03525,
+      "breakeven_median": 78.44832734510615,
+      "breakeven_p5": 19.835158962056315,
+      "breakeven_p95": 768.0014344963802
+    }
+  },
+  "credit_deployment_share": 0.093,
+  "credit_mean_hours_freed": 15.89370556907402
+}

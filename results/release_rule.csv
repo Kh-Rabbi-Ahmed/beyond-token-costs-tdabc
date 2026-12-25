@@ -1,0 +1,16 @@
+case,release,share_paying,cash_median,cash_p5,cash_p95
+W_Validate (credit),0.0,0.0,0.0,0.0,0.0
+W_Validate (credit),0.5,0.015,0.0,0.0,0.0
+W_Validate (credit),1.0,0.093,0.0,0.0,1633.5168
+W_Complete share 0.5,0.0,0.0,0.0,0.0,0.0
+W_Complete share 0.5,0.5,0.7488,491.7796,0.0,1629.911
+W_Complete share 0.5,1.0,0.9158,1793.4506,0.0,3812.4452
+W_Complete share 1.0,0.0,0.0,0.0,0.0,0.0
+W_Complete share 1.0,0.5,0.8872,1636.5881,0.0,3704.6589
+W_Complete share 1.0,1.0,0.953,4276.8677,77.8282,8176.0389
+"Process, share 0.5",0.0,0.0,0.0,0.0,0.0
+"Process, share 0.5",0.5,0.7495,495.6623,0.0,1657.8849
+"Process, share 0.5",1.0,0.917,1850.0558,0.0,4589.8933
+"Process, share 1.0",0.0,0.0,0.0,0.0,0.0
+"Process, share 1.0",0.5,0.8875,1642.0321,0.0,3767.6186
+"Process, share 1.0",1.0,0.9532,4359.1824,78.7604,8912.4041

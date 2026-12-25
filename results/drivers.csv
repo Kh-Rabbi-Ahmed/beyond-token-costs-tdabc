@@ -1,0 +1,13 @@
+parameter,spearman
+rework,-0.413
+rho,-0.412
+repeat,-0.219
+gov_low,-0.218
+delta,0.159
+ai_cost,-0.106
+sigma,-0.091
+gov_high,-0.076
+catch,0.064
+agree,0.053
+margin,-0.03
+pd,-0.009
